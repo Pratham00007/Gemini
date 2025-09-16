@@ -1,0 +1,19 @@
+android {
+    // ...existing android config...
+    
+    namespace "com.example.gemini"  // Add this line
+    
+    defaultConfig {
+        // ...existing defaultConfig...
+    }
+}
+
+// Add these lines at the bottom of the file
+allprojects {
+    repositories {
+        maven {
+            url "https://jitpack.io"
+        }
+        // ...other repositories...
+    }
+}
